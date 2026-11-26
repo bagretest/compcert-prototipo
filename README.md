@@ -1,6 +1,14 @@
 # CompcerT: protótipo navegável
 
-Protótipo animado do CompcerT, um marketplace de materiais e serviços industriais. Projeto de faculdade.
+Protótipo animado do CompcerT, um marketplace de materiais e serviços industriais.
+
+## Sobre o projeto
+
+Projeto universitário desenvolvido para a **Universidade São Judas Tadeu**, na matéria de **Design de Interface**.
+
+O projeto também se relaciona ao **ODS 12 da ONU (Consumo e Produção Responsáveis)**.
+
+Como parte do trabalho, foram estudadas plataformas similares e possíveis concorrentes e feitas análises como **SWOT** e **5W2H**, entre outras.
 
 **Demonstração:** https://bagretest.github.io/compcert-prototipo/ (disponível depois de ativar o GitHub Pages)
 
