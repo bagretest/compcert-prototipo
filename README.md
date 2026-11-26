@@ -40,10 +40,6 @@ LICENSE      licença do código
 
 Para ver no computador, abra o `index.html` no navegador, mantendo a pasta `img` ao lado dele.
 
-## Publicar no GitHub Pages
-
-Em **Settings > Pages**, escolha **Deploy from a branch**, branch `main`, pasta `/ (root)` e clique em **Save**.
-
 ## Licença
 
 O código está sob a [licença MIT](LICENSE).
